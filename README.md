@@ -63,7 +63,7 @@ systemctl start xoa-proxy.socket
 Upgrades disable the old service's boot enablement and enable the socket. If the
 old service is running, its package restart drains the current import before the
 socket takes over. Removal stops and disables both units. Local service overrides
-should be reviewed before upgrading this alpha release.
+should be reviewed before each upgrade while XCP-HL is in beta.
 
 Set `XOA_PROXY_IDLE_SECONDS` in a service drop-in to a positive number of seconds
 (default 60). Change the address/port with a socket drop-in (`ListenStream=` to
